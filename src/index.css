@@ -1,0 +1,166 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #131921;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 18px;
+  gap: 20px;
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-logo-link {
+  display: flex;
+  align-items: flex-end;
+  text-decoration: none;
+  color: white;
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.nav-logo-locale {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.location,
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.nav-line-1 {
+  font-size: 12px;
+  color: #cccccc;
+}
+
+.nav-line-2 {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.search-container {
+  display: flex;
+  flex: 1;
+  max-width: 750px;
+  height: 40px;
+}
+
+.search-select {
+  border: none;
+  padding: 0 10px;
+  background: #f3f3f3;
+  border-radius: 4px 0 0 4px;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  outline: none;
+}
+
+.search-button {
+  background: #febd69;
+  border: none;
+  padding: 0 18px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.cart-count {
+  color: #f08804;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.sub-navbar {
+  background: #232f3e;
+  color: white;
+  display: flex;
+  gap: 20px;
+  padding: 10px 18px;
+  font-size: 14px;
+}
+
+.sub-navbar span {
+  cursor: pointer;
+}
+/* Navbar logo container */
+.nav-logo-link {
+  display: flex;
+  align-items: flex-end;
+  text-decoration: none;
+  position: relative;
+  padding: 10px 8px;
+  width: fit-content;
+  background-color: #131921; /* Amazon dark navy */
+  font-family: Arial, sans-serif;
+}
+
+/* Main amazon text */
+.nav-logo-base::before {
+  content: "amazon";
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  line-height: 1;
+  display: block;
+  position: relative;
+}
+
+/* Orange smile arrow */
+.nav-logo-base::after {
+  content: "";
+  position: absolute;
+  width: 75px;
+  height: 12px;
+  border-bottom: 5px solid #ff9900;
+  border-radius: 50%;
+  left: 5px;
+  bottom: 5px;
+  transform: rotate(-5deg);
+}
+
+/* Optional hidden extension */
+.nav-logo-ext {
+  display: none;
+}
+
+/* Country locale */
+.nav-logo-locale {
+  font-size: 14px;
+  color: white;
+  font-weight: 500;
+  margin-left: 2px;
+  margin-bottom: 6px;
+}
+
+/* Hover border like Amazon */
+.nav-logo-link:hover {
+  border: 1px solid white;
+  border-radius: 2px;
+}
